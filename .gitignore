@@ -1,0 +1,9 @@
+.weeks/
+*.env
+*.env.*
+*.part
+purl-orbit-*.json
+local.html
+resumed.html
+week.html
+node_modules/
